@@ -116,9 +116,9 @@ h6 {
 	color: var(--pressed-state);
 }
 
-/* .current  {
-	
-} */
+.current {
+	color: var(--pressed-state);
+}
 
 .nav-link::after {
 	content: '';
